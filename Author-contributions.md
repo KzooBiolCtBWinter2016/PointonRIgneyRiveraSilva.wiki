@@ -4,4 +4,4 @@ Henry
 
 Tucker
 
-Benjamin Rivera, class 2018: 
+Benjamin Rivera, class 2018: Breadboard, fritzing diagram, if statements, and discussion write out
