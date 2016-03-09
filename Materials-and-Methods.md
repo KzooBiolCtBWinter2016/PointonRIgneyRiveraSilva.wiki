@@ -18,6 +18,4 @@ Code was constructed modifying the template presented with purchase of sensor. P
 
 ##Testing for Accuracy
  
-Temperature and humidity reading from the sensor were accurately calibrated using the Vernier digital temperature probe and relative humidity sensor. Adjustments were executed as needed. 
-
-	
+Arduino system was assembled following the exact layout of our fritzing diagram. Pin ports were established in this part of the process, and also modifications such as the soldering were executed when needed. Both humidifier and heating pad were added to the relays, completing the assembly of our Arduino system.
