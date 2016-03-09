@@ -2,6 +2,7 @@ Carollina Gurgel Silva, class of 2017: Contributed to the creation of the circui
 
 Henry
 
-Tucker
+
+Tucker Rigney, Class of 2017: Contributed to Fritzing Diagram, pseudocode/final code, layout of Arduino system, and was responsible for Materials and Methods section. 
 
 Benjamin Rivera, class 2018: Breadboard, fritzing diagram, if statements, and discussion write out
