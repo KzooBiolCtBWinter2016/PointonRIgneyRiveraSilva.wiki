@@ -1,3 +1,5 @@
+![](http://i.imgur.com/uyIDGte.png)
+
 DHT22 Up and running!
 
 |Humidity(%)|Temperature(*C)|
